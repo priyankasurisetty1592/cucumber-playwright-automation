@@ -1,0 +1,36 @@
+# Node modules
+node_modules/
+
+# Test results
+test-results/
+playwright-report/
+allure-results/
+allure-report/
+
+# Screenshots and videos
+screenshots/
+videos/
+*.png
+*.mp4
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment variables
+.env
+.env.local
+
+# Cucumber reports
+cucumber-report.json
+cucumber-report.html
