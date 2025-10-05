@@ -89,7 +89,7 @@ Then('I should be logged in as {string}', async function (username) {
   await expect(usernameLocator).toBeVisible({ timeout: 10000 });
 });
 
-// After hook to delete the created account and close browser after each scenario
+// After hook 123 to delete the created account and close browser after each scenario
 After({ tags: 'not @cart' }, async function () {
   console.log('Running cleanup - deleting test account...');
   
